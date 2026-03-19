@@ -71,6 +71,22 @@ pip install agent-coral[tray]
 coral-tray
 ```
 
+### Nix dev shell + direnv
+
+If you use Nix, this repo now includes a `flake.nix` and `.envrc`.
+
+```bash
+direnv allow
+```
+
+Or enter the shell manually:
+
+```bash
+nix develop
+```
+
+The dev shell provides the main development tools used in this repo, including Python 3.12, git, tmux, sqlite, node, pytest, black, flake8, and MkDocs.
+
 ## Launch agents and web dashboard
 
 You can launch the web server directly using `coral` or `coral-dashboard`:
